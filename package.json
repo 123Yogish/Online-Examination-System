@@ -1,0 +1,26 @@
+{
+  "name": "online-examination-system",
+  "version": "1.0.0",
+  "description": "Full-Stack Online Examination System (MERN Stack)",
+  "private": true,
+  "scripts": {
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "install:all": "npm run install:server && npm run install:client",
+    "seed": "cd server && npm run seed",
+    "test": "cd server && npm test",
+    "dev:server": "cd server && npm run start",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build"
+  },
+  "keywords": [
+    "online-examination-system",
+    "mern",
+    "react",
+    "nodejs",
+    "mongodb",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  body {
+    margin: 0;
+    padding: 30px;
+    background: #ffffff;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .container {
+    width: 820px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .box {
+    width: 680px;
+    border-radius: 12px;
+    padding: 16px 24px;
+    text-align: center;
+    border: 1.5px solid #000;
+  }
+  .tier1 {
+    background: #e0e7ff;
+    border-color: #4338ca;
+  }
+  .tier2 {
+    background: #ecfdf5;
+    border-color: #059669;
+  }
+  .tier3 {
+    background: #fdf2f8;
+    border-color: #db2777;
+  }
+  .split {
+    display: flex;
+    gap: 16px;
+    width: 680px;
+  }
+  .half-box {
+    flex: 1;
+    border-radius: 12px;
+    padding: 14px 20px;
+    text-align: center;
+    border: 1.5px solid;
+  }
+  .b-left {
+    background: #ecfdf5;
+    border-color: #059669;
+  }
+  .b-right {
+    background: #fef3c7;
+    border-color: #d97706;
+  }
+  .title {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: #111827;
+  }
+  .sub {
+    font-size: 12px;
+    color: #4b5563;
+    font-weight: 500;
+  }
+  .arrow {
+    font-size: 20px;
+    font-weight: bold;
+    color: #374151;
+    line-height: 1;
+  }
+  .protocol {
+    background: #f3f4f6;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-size: 11px;
+    font-weight: 600;
+    color: #1f2937;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <div class="box tier1">
+      <div class="title">Presentation Tier - React + Vite (Browser)</div>
+      <div class="sub">Pages: Auth, Student Dashboard, Examiner Dashboard, Catalog, Live Exam, Solution Review, Submissions</div>
+    </div>
+
+    <div class="arrow">↓</div>
+    <div class="protocol">
+      REST API calls (JSON) over /api<br>
+      <span style="font-weight: 400; color: #6b7280;">JWT Bearer Token sent in Authorization header</span>
+    </div>
+    <div class="arrow">↓</div>
+
+    <div class="split">
+      <div class="half-box b-left">
+        <div class="title">Application Tier - Node.js + Express</div>
+        <div class="sub">Routing &bull; JWT Auth &bull; Role Guards &bull; Error Handling &bull; CORS</div>
+      </div>
+      <div class="half-box b-right">
+        <div class="title">Business Logic Controllers</div>
+        <div class="sub">auth &bull; exams (CRUD) &bull; attempts &bull; instant grading &bull; analytics</div>
+      </div>
+    </div>
+
+    <div class="arrow">↓</div>
+
+    <div class="box tier3">
+      <div class="title">Data Tier - MongoDB (via Mongoose ODM)</div>
+      <div class="sub">Collections: Users (Hashed Credentials, Roles) &bull; Exams (Question Banks) &bull; Attempts (Evaluations & Logs)</div>
+    </div>
+  </div>
+</body>
+</html>
